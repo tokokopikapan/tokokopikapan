@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Toko Kopi Kapan | Semarang</title>
+<meta name="description" content="Toko Kopi Kapan - Temukan kopi favoritmu di Semarang.">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f1e9;
+  color: #26221e;
+  line-height: 1.6;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: #211d19;
+  color: white;
+}
+.logo { font-size: 23px; font-weight: 800; letter-spacing: 2px; }
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+.hero {
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  padding: 80px 10%;
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(20,17,14,.88), rgba(20,17,14,.25)),
+    url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1800') center/cover;
+}
+.hero-content { max-width: 650px; }
+.eyebrow {
+  color: #d5b78c;
+  letter-spacing: 4px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.hero h1 {
+  font-size: clamp(45px, 7vw, 76px);
+  line-height: 1.08;
+  margin: 20px 0;
+}
+.hero p { color: #e4ded5; max-width: 480px; }
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 28px;
+  background: #c49b6c;
+  color: #211d19;
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+section { padding: 85px 10%; }
+.section-title { text-align: center; margin-bottom: 45px; }
+.section-title small { color: #9b744c; letter-spacing: 3px; }
+.section-title h2 { font-size: 36px; margin-top: 10px; }
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 55px;
+  align-items: center;
+}
+.about img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+}
+.about h2 { font-size: 38px; margin: 15px 0; }
+.about p { color: #6e665d; }
+.menu { background: #eae3d8; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+.menu-card {
+  background: #f9f6f0;
+  padding: 32px 25px;
+  border-bottom: 3px solid #b58a5b;
+}
+.menu-card h3 { font-size: 21px; margin-bottom: 8px; }
+.menu-card p { font-size: 14px; color: #777066; }
+.menu-card span {
+  display: block;
+  margin-top: 15px;
+  color: #956c42;
+  font-weight: bold;
+}
+.quote {
+  background: #29231e;
+  color: #f5f1e9;
+  text-align: center;
+}
+.quote h2 { font-size: 36px; max-width: 700px; margin: auto; }
+.quote p { margin-top: 20px; color: #c7b9a8; }
+.location { text-align: center; }
+.location p { color: #746c62; margin-top: 12px; }
+.location a { color: #956c42; font-weight: bold; }
+footer {
+  padding: 35px 10%;
+  text-align: center;
+  background: #211d19;
+  color: #bdb3a7;
+  font-size: 13px;
+}
+@media(max-width: 700px) {
+  nav { padding: 18px 5%; flex-wrap: wrap; gap: 15px; }
+  nav a { margin-left: 0; margin-right: 13px; font-size: 11px; }
+  .hero { min-height: 480px; padding: 65px 7%; }
+  section { padding: 65px 7%; }
+  .about { grid-template-columns: 1fr; gap: 25px; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .about img { height: 280px; }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">KAPAN.</div>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#menu">MENU</a>
+    <a href="#location">LOCATION</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">TOKO KOPI KAPAN · SEMARANG</div>
+    <h1>Good Coffee.<br>Good Moments.</h1>
+    <p>
+      Secangkir kopi, teman untuk memulai hari,
+      menemani pekerjaan, dan menikmati setiap momen.
+    </p>
+    <a class="btn" href="#menu">EXPLORE OUR MENU</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1000" alt="Coffee preparation">
+    <div>
+      <div class="eyebrow">OUR STORY</div>
+      <h2>Lebih dari sekadar secangkir kopi.</h2>
+      <p>
+        Toko Kopi Kapan hadir di Semarang untuk menemani
+        berbagai cerita dan aktivitas sehari-hari.
+        Dari kopi pagi hingga teman bekerja di tengah
+        kesibukan, selalu ada waktu untuk menikmati kopi.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="section-title">
+    <small>WHAT WE SERVE</small>
+    <h2>Our Menu</h2>
+    <p>Temukan minuman favoritmu.</p>
+  </div>
+  <div class="menu-grid">
+    <div class="menu-card">
+      <h3>Americano</h3>
+      <p>Kopi dengan karakter kuat dan rasa yang tegas.</p>
+      <span>Mulai Rp15.000</span>
+    </div>
+    <div class="menu-card">
+      <h3>KAPAN Caramel</h3>
+      <p>Signature coffee dengan perpaduan rasa caramel dan susu.</p>
+      <span>Signature Series</span>
+    </div>
+    <div class="menu-card">
+      <h3>Matcha</h3>
+      <p>Minuman matcha untuk menemani harimu.</p>
+      <span>Matcha Series</span>
+    </div>
+    <div class="menu-card">
+      <h3>Cappuccino</h3>
+      <p>Perpaduan espresso, susu, dan foam.</p>
+      <span>Coffee Series</span>
+    </div>
+    <div class="menu-card">
+      <h3>Butterscotch</h3>
+      <p>Minuman creamy dengan karakter rasa butterscotch.</p>
+      <span>Favorite Series</span>
+    </div>
+    <div class="menu-card">
+      <h3>Chocolate</h3>
+      <p>Minuman cokelat untuk menikmati waktu santai.</p>
+      <span>Non Coffee Series</span>
+    </div>
+  </div>
+</section>
+
+<section class="quote">
+  <h2>"Every cup has its own moment."</h2>
+  <p>Make today a little better with coffee.</p>
+</section>
+
+<section class="location" id="location">
+  <div class="section-title">
+    <small>COME VISIT US</small>
+    <h2>Find Us</h2>
+  </div>
+  <p>Temukan Toko Kopi Kapan di Semarang.</p>
+  <p><a href="https://www.google.com/maps/search/?api=1&query=Toko+Kopi+Kapan+Semarang" target="_blank">Lihat lokasi di Google Maps ↗</a></p>
+</section>
+
+<footer>
+  <div class="logo">KAPAN.</div>
+  <p>© 2026 Toko Kopi Kapan. All Rights Reserved.</p>
+  <p>Semarang, Indonesia</p>
+</footer>
+
+</body>
+</html>
